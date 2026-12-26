@@ -1,0 +1,61 @@
+.pageContainer {
+  padding: 1.5rem;
+  width: 95%;
+  max-width: 1600px;
+  margin: 0 auto;
+}
+
+.contentLayout {
+  display: flex;
+  flex-direction: column-reverse; /* Completion card on top in mobile */
+  gap: 2rem;
+}
+
+@media (min-width: 1024px) {
+  .contentLayout {
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 3rem; /* Increased spacing */
+  }
+}
+
+.mainColumn {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.sideColumn {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+@media (min-width: 1024px) {
+  .mainColumn {
+    flex: 6; /* 60% of layout */
+  }
+
+  .sideColumn {
+    flex: 4; /* 40% of layout */
+    width: auto;
+    flex-shrink: 0;
+    position: sticky;
+    top: 2rem; /* Stick to top if scrolling */
+  }
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.actions {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 1rem;
+}

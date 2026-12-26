@@ -1,0 +1,43 @@
+.dangerZone {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  padding-top: 2rem;
+  margin-top: 1.5rem;
+  border-top: 1px solid var(--border-default);
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--color-error);
+}
+
+.icon {
+  width: 20px;
+  height: 20px;
+}
+
+.title {
+  font-size: 1.125rem;
+  font-weight: 700;
+}
+
+.description {
+  font-size: 0.875rem;
+  color: var(--text-secondary);
+  line-height: 1.5;
+}
+
+.deleteButton {
+  color: var(--error);
+  border-color: color-mix(in srgb, var(--color-error) 15%, transparent);
+  width: fit-content;
+}
+
+.deleteButton:hover {
+  background: var(--color-error);
+  color: white;
+  border-color: var(--color-error);
+}

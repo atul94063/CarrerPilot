@@ -1,0 +1,33 @@
+.removableBadgeWrapper {
+  display: inline-flex;
+  align-items: center;
+  position: relative;
+}
+
+.removeButton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-left: 0.25rem;
+  padding: 0.125rem;
+  border: none;
+  background: transparent;
+  color: currentColor;
+  cursor: pointer;
+  border-radius: 50%;
+  opacity: 0.7;
+  transition: opacity 0.2s ease, background-color 0.2s ease, color 0.2s ease;
+}
+
+.removeButton:hover,
+.removeButton:focus-visible {
+  opacity: 1;
+  background-color: color-mix(in srgb, var(--color-error) 15%, transparent);
+  color: var(--color-error);
+  outline: none;
+}
+
+/* Ensure the underlying badge gets a bit more padding on the right to accommodate the button */
+.withRemove {
+  padding-right: 0.25rem;
+}

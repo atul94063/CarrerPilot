@@ -1,0 +1,130 @@
+.summary {
+  background: var(--surface-primary);
+  border-radius: var(--radius-xl);
+  padding: 1.5rem;
+  border: 1px solid var(--border-default);
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  position: sticky;
+  top: 1.5rem;
+}
+
+:global(.dark) .summary {
+  background: var(--surface-primary);
+}
+
+.summaryTitle {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--text-heading);
+}
+
+.items {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.item {
+  display: flex;
+  gap: 1rem;
+  align-items: flex-start;
+}
+
+.icon {
+  width: 20px;
+  height: 20px;
+  color: var(--color-brand);
+  margin-top: 0.125rem;
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.label {
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--text-secondary);
+}
+
+.value {
+  font-size: 0.9375rem;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.statusBadgeWrapper {
+  margin-top: 0.125rem;
+}
+
+.matchBadge {
+  width: fit-content;
+  margin-top: 0.125rem;
+}
+
+.matchLink {
+  color: var(--color-brand);
+  font-size: 1rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.progressBarSecondary {
+  height: 100%;
+  border-radius: 9999px;
+  background: var(--color-brand);
+  transition: width 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.progressBarSecondary:hover {
+  background: color-mix(in srgb, var(--color-brand) 85%, black);
+}
+
+:global(.dark) .progressBarSecondary {
+  background: color-mix(in srgb, var(--color-brand) 85%, white);
+}
+
+.link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: white;
+  text-decoration: none;
+  background: var(--color-brand);
+  padding: 0.875rem 1rem;
+  border-radius: var(--radius-md);
+  transition: all 0.2s ease;
+  width: 100%;
+  border: none;
+  margin-top: 0.5rem;
+  box-shadow: var(--shadow-sm);
+}
+
+:global(.dark) .link {
+  background: var(--color-brand);
+}
+
+.link:hover {
+  background: color-mix(in srgb, var(--color-brand) 85%, black);
+  transform: translateY(-1px);
+  box-shadow: var(--shadow-md);
+}
+
+:global(.dark) .link:hover {
+  background: color-mix(in srgb, var(--color-brand) 85%, white);
+}
+
+.linkIcon {
+  width: 16px;
+  height: 16px;
+}

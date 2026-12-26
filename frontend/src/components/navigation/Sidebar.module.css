@@ -1,0 +1,29 @@
+.root {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  /* One step darker than the main surface — separates nav from workspace */
+  background-color: var(--sidebar-bg);
+  border-right: 1px solid var(--border-default);
+  overflow: hidden;
+}
+
+
+.header {
+  flex-shrink: 0;
+  padding: 1rem 1.25rem 0.75rem;
+  overflow: hidden;
+}
+
+.headerCollapsed {
+  padding: 1rem 0.75rem 0.75rem;
+  display: flex;
+  justify-content: center;
+}
+
+.brandLink {
+  display: inline-flex;
+  text-decoration: none;
+  border-radius: var(--radius-sm);
+  flex-shrink: 0;
+}

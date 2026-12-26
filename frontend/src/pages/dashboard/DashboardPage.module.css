@@ -1,0 +1,531 @@
+.root {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  padding-bottom: 3rem;
+}
+
+.errorWrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 50dvh;
+}
+
+/* Welcome Banner */
+.welcomeBanner {
+  background-color: var(--surface-primary);
+  border: 1px solid var(--border-default);
+  border-radius: var(--radius-xl);
+  padding: 1.25rem 1.75rem;
+  box-shadow: var(--shadow-sm);
+}
+
+.welcomeInner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.greeting {
+  margin: 0;
+  font-size: 1.25rem;
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  color: var(--text-heading);
+  line-height: 1.2;
+}
+
+.targetRoles {
+  margin: 0;
+  font-size: 0.8125rem;
+  font-weight: 500;
+  color: var(--color-brand);
+  margin-top: 0.25rem;
+}
+
+.motivational {
+  margin: 0;
+  font-size: 0.75rem;
+  color: var(--text-secondary);
+  flex-shrink: 0;
+}
+
+/* Welcome Skeleton */
+.welcomeSkeleton {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.skeletonWelcomeTitle {
+  width: 35%;
+  height: 1.75rem;
+}
+
+.skeletonWelcomeDesc {
+  width: 50%;
+  height: 0.875rem;
+}
+
+.overviewSection {
+  gap: 1rem;
+}
+
+/* KPI Cards */
+.kpiGrid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.25rem;
+}
+
+@media (min-width: 640px) {
+  .kpiGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .kpiGrid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+/* Resume Overview + Recommended Next Step panel */
+.resumePanel {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+}
+
+@media (min-width: 1024px) {
+  .resumePanel {
+    grid-template-columns: 1.15fr 0.85fr;
+  }
+}
+
+.nextStepWrapper {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+/* Resume panel content */
+.resumeCardContent {
+  display: flex;
+  flex-direction: column;
+  gap: 1.75rem;
+}
+
+.resumeItemRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+}
+
+.resumeInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 0.125rem;
+  min-width: 0;
+}
+
+.resumeTitleText {
+  font-size: 0.9375rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.resumeFileText {
+  font-size: 0.75rem;
+  color: var(--text-secondary);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.skillsMetaRow {
+  display: flex;
+  gap: 1.5rem;
+  background-color: var(--surface-primary-hover);
+  padding: 0.75rem 1rem;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-default);
+}
+
+.skillsMetaCol {
+  display: flex;
+  flex-direction: column;
+}
+
+.metaVal {
+  font-size: 1.125rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  line-height: 1;
+}
+
+.metaLabel {
+  font-size: 0.6875rem;
+  color: var(--text-secondary);
+  margin-top: 0.25rem;
+}
+
+.activeSkillsGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.groupLabel {
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--text-secondary);
+}
+
+.skillsList {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.375rem;
+}
+
+.emptyStrengths {
+  font-size: 0.8125rem;
+  color: var(--text-secondary);
+  font-style: italic;
+}
+
+.cardActions {
+  display: flex;
+  gap: 0.75rem;
+  align-items: center;
+  margin-top: 0.25rem;
+  flex-wrap: wrap;
+}
+
+.actionLink {
+  text-decoration: none;
+  display: inline-flex;
+}
+
+.actionBtn {
+  gap: 0.375rem;
+}
+
+.skeletonStack {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+/* Quick Actions */
+.quickActionsCard {
+  overflow: hidden;
+}
+
+.actionsList {
+  display: flex;
+  flex-direction: column;
+  gap: 0.125rem;
+}
+
+.quickActionLink {
+  text-decoration: none;
+  display: block;
+  border-radius: var(--radius-md);
+  outline: none;
+}
+
+.quickActionItem {
+  display: flex;
+  align-items: center;
+  padding: 0.6875rem 0.75rem;
+  border-radius: var(--radius-md);
+  transition: background-color 0.12s ease;
+  gap: 0.75rem;
+}
+
+.quickActionItem:hover {
+  background-color: var(--surface-hover);
+}
+
+.quickActionLink:focus-visible .quickActionItem {
+  background-color: var(--surface-hover);
+  outline: var(--focus-ring);
+  outline-offset: -1px;
+}
+
+.quickActionIcon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 1.75rem;
+  height: 1.75rem;
+  border-radius: var(--radius-sm);
+  background-color: var(--surface-hover);
+  color: var(--text-secondary);
+  flex-shrink: 0;
+}
+
+.quickActionItem:hover .quickActionIcon {
+  color: var(--text-primary);
+}
+
+.quickActionText {
+  display: flex;
+  flex-direction: column;
+  gap: 0.125rem;
+  min-width: 0;
+}
+
+.quickActionTitle {
+  font-size: 0.875rem;
+  font-weight: 550;
+  color: var(--text-primary);
+  transition: color 0.12s ease;
+}
+
+.quickActionItem:hover .quickActionTitle {
+  color: var(--accent);
+}
+
+.quickActionDesc {
+  font-size: 0.75rem;
+  color: var(--text-secondary);
+}
+
+.quickActionArrow {
+  color: var(--text-secondary);
+  flex-shrink: 0;
+  transition: transform 0.15s ease, color 0.15s ease;
+}
+
+.quickActionItem:hover .quickActionArrow {
+  color: var(--text-primary);
+  transform: translateX(2px);
+}
+
+.kpiLink {
+  text-decoration: none;
+  color: inherit;
+  display: flex;
+  outline: none;
+  border-radius: var(--radius-lg);
+}
+
+.kpiLink:focus-visible {
+  outline: var(--focus-ring);
+  outline-offset: var(--focus-ring-offset);
+}
+
+.kpiLink > :global(.card) {
+  width: 100%;
+}
+
+/* ── Your Top Opportunities ────────────────────────────── */
+
+.opportunitiesCard {
+  overflow: visible;
+}
+
+.opportunitiesModule {
+  position: relative;
+}
+
+.opportunitiesGrid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.25rem;
+  transition: filter 0.2s ease, opacity 0.2s ease;
+}
+
+@media (min-width: 640px) {
+  .opportunitiesGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .opportunitiesGrid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* Blur / dim content on hover or keyboard focus */
+@media (hover: hover) {
+  .opportunitiesModule:hover .opportunitiesGrid,
+  .opportunitiesModule:focus-within .opportunitiesGrid {
+    filter: blur(2px);
+    opacity: 0.4;
+    pointer-events: none;
+    user-select: none;
+  }
+}
+
+/* Overlay — centered CTA */
+.opportunitiesOverlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.2s ease;
+  z-index: 1;
+}
+
+@media (hover: hover) {
+  .opportunitiesModule:hover .opportunitiesOverlay,
+  .opportunitiesModule:focus-within .opportunitiesOverlay {
+    opacity: 1;
+    pointer-events: auto;
+  }
+}
+
+/* Hide overlay on touch devices */
+@media (hover: none) {
+  .opportunitiesOverlay {
+    display: none;
+  }
+}
+
+.exploreBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.75rem 1.625rem;
+  border-radius: var(--radius-md);
+  font-size: 0.9375rem;
+  font-weight: 600;
+  color: #fff;
+  background-color: var(--color-brand);
+  border: none;
+  cursor: pointer;
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.35);
+  transition: opacity 0.15s ease, transform 0.15s ease;
+}
+
+.exploreBtn:hover {
+  opacity: 0.9;
+  transform: translateY(-1px);
+}
+
+.exploreBtn:focus-visible {
+  outline: var(--focus-ring);
+  outline-offset: var(--focus-ring-offset);
+}
+
+/* Mobile fallback — always visible on touch screens */
+.exploreMobileFallback {
+  display: none;
+  margin-top: 1.25rem;
+  text-align: center;
+}
+
+@media (hover: none) {
+  .exploreMobileFallback {
+    display: block;
+  }
+}
+
+.exploreBtnMobile {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.375rem;
+  padding: 0.5625rem 1.25rem;
+  border-radius: var(--radius-md);
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--color-brand);
+  background-color: color-mix(in srgb, var(--color-brand) 8%, transparent);
+  border: 1px solid color-mix(in srgb, var(--color-brand) 25%, transparent);
+  cursor: pointer;
+  transition: background-color 0.15s ease, border-color 0.15s ease;
+}
+
+.exploreBtnMobile:hover {
+  background-color: color-mix(in srgb, var(--color-brand) 15%, transparent);
+  border-color: var(--color-brand);
+}
+
+.exploreBtnMobile:focus-visible {
+  outline: var(--focus-ring);
+  outline-offset: var(--focus-ring-offset);
+}
+
+/* Opportunity mini-cards */
+.opportunityMiniCard {
+  display: flex;
+  flex-direction: column;
+  gap: 0.875rem;
+  padding: 1.125rem 1.25rem;
+  background-color: var(--surface-primary);
+  border: 1px solid var(--border-default);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+}
+
+.miniCardHeader {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+}
+
+.miniCardLogo {
+  flex-shrink: 0;
+}
+
+.miniCardTitles {
+  display: flex;
+  flex-direction: column;
+  gap: 0.125rem;
+  min-width: 0;
+  flex: 1;
+}
+
+.miniCardTitle {
+  font-size: 0.9375rem;
+  font-weight: 650;
+  color: var(--text-heading);
+  letter-spacing: -0.015em;
+  line-height: 1.25;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.miniCardCompany {
+  font-size: 0.8125rem;
+  color: var(--text-secondary);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.miniCardBadge {
+  flex-shrink: 0;
+}
+
+.miniCardMeta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.625rem;
+}
+
+.miniCardMetaItem {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+  font-size: 0.75rem;
+  color: var(--text-secondary);
+}

@@ -1,0 +1,70 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 3rem 1.5rem;
+  width: 100%;
+}
+
+.iconWrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 3.5rem;
+  height: 3.5rem;
+  border-radius: 50%;
+  background-color: var(--surface-primary);
+  border: 1px solid var(--border-default);
+  color: var(--text-secondary);
+  margin-bottom: 1rem;
+}
+
+.title {
+  margin: 0;
+  font-size: var(--font-size-h3);
+  font-weight: 600;
+  color: var(--text-primary);
+  letter-spacing: -0.01em;
+}
+
+.description {
+  margin: 0;
+  font-size: var(--font-size-body);
+  color: var(--text-secondary);
+  line-height: 1.5;
+  margin-top: 0.25rem;
+  max-width: 28rem;
+}
+
+.actionsRow {
+  display: flex;
+  gap: 0.75rem;
+  justify-content: center;
+  margin-top: 1.25rem;
+}
+
+.actionBtn {
+  margin-top: 1.25rem;
+}
+
+/* Error variations */
+.errorContainer {
+  border: 1px solid color-mix(in srgb, var(--color-error) 25%, transparent);
+  background-color: color-mix(in srgb, var(--color-error) 5%, transparent);
+  border-radius: var(--radius-xl);
+  max-width: 32rem;
+  margin-inline: auto;
+}
+
+.errorIconWrapper {
+  background-color: color-mix(in srgb, var(--color-error) 15%, transparent);
+  color: var(--color-error);
+  border: none;
+}
+
+.errorMessage {
+  color: var(--color-error);
+  font-family: var(--font-sans);
+}

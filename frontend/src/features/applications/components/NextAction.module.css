@@ -1,0 +1,70 @@
+.card {
+  border-radius: var(--radius-xl);
+  padding: 1.5rem;
+  border: 1px solid color-mix(in srgb, var(--color-brand) 30%, transparent);
+  background-color: color-mix(in srgb, var(--color-brand) 8%, transparent);
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+:global(.dark) .card {
+  background-color: color-mix(in srgb, var(--color-brand) 5%, transparent);
+  border-color: color-mix(in srgb, var(--color-brand) 20%, transparent);
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.iconWrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  background-color: var(--surface-primary);
+  border-radius: 50%;
+  color: var(--color-brand);
+  box-shadow: 0 2px 4px var(--border-default);
+}
+
+:global(.dark) .iconWrapper {
+  background-color: var(--surface-primary);
+}
+
+.icon {
+  width: 16px;
+  height: 16px;
+}
+
+.title {
+  font-size: 1rem;
+  font-weight: 700;
+  color: color-mix(in srgb, var(--color-brand) 85%, black);
+}
+
+:global(.dark) .title {
+  color: color-mix(in srgb, var(--color-brand) 65%, white);
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.actionText {
+  font-size: 1.0625rem;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.actionDesc {
+  font-size: 0.875rem;
+  color: var(--text-secondary);
+  line-height: 1.4;
+}

@@ -1,0 +1,74 @@
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.625rem;
+}
+
+@media (max-width: 640px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.card {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem;
+  background: var(--surface-primary);
+  border: 1px solid var(--border-default);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+:global(.dark) .card {
+  background: var(--surface-primary);
+}
+
+.card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+}
+
+.iconWrapper {
+  width: 32px;
+  height: 32px;
+  flex-shrink: 0;
+  border-radius: var(--radius-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--surface-hover);
+  color: var(--text-secondary);
+}
+
+:global(.dark) .iconWrapper {
+  background: var(--surface-primary);
+  color: var(--text-secondary);
+}
+
+.iconWrapper[data-type="positive"] {
+  background: color-mix(in srgb, var(--color-success) 10%, transparent);
+  color: var(--color-success);
+}
+
+:global(.dark) .iconWrapper[data-type="positive"] {
+  background: color-mix(in srgb, var(--color-success) 15%, transparent);
+}
+
+.iconWrapper[data-type="action"] {
+  background: color-mix(in srgb, var(--color-brand) 10%, transparent);
+  color: var(--color-brand);
+}
+
+:global(.dark) .iconWrapper[data-type="action"] {
+  background: color-mix(in srgb, var(--color-brand) 10%, transparent);
+}
+
+.text {
+  font-size: 1.0625rem;
+  color: var(--text-primary);
+  line-height: 1.5;
+  font-weight: 500;
+}
